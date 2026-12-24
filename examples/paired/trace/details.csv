@@ -1,0 +1,101 @@
+﻿method,id,reference,single choice,ranked choices,status@1,status@3,hit@1,hit@3
+GLM-5.4,D7145f0820beff2,[46],46,"[46, 44, 50]",ok,ok,1,1
+GLM-5.4,Ddd22ce675423e7,[64],64,"[64, 56, 90]",ok,ok,1,1
+GLM-5.4,Daa2081075590f6,[26],26,"[26, 24, None]",ok,invalid_steps,1,1
+GLM-5.4,D3e6c038e666d39,[56],56,"[56, 36, 52]",ok,ok,1,1
+GLM-5.4,Daf11d393e6e181,[52],52,"[52, 50, 72]",ok,ok,1,1
+GLM-5.4,D0891e727a5df10,[68],68,"[68, 66, 40]",ok,ok,1,1
+GLM-5.4,D9bca1c9f9ced01,[50],50,"[50, 48, 52]",ok,ok,1,1
+GLM-5.4,Da10cbbf921a220,[52],52,"[38, 26, 42]",ok,ok,1,0
+GLM-5.4,D78b7fb62b19936,[28],28,"[22, 28, 40]",ok,ok,1,1
+GLM-5.4,D2f8b2f6d856b5e,[30],30,"[30, 28, None]",ok,invalid_steps,1,1
+GLM-5.4,D65235931410139,[28],28,"[28, 24, 30]",ok,ok,1,1
+GLM-5.4,Dd70084660231c6,[58],86,"[48, 42, 66]",ok,ok,0,0
+GLM-5.4,Dbed20589c89eec,[166],91,"[100, 90, 166]",invalid_step,ok,0,1
+GLM-5.4,D9cc70adbfb8ccf,[28],42,"[28, 42, 30]",ok,ok,0,1
+GLM-5.4,D063f51736aa39c,[28],28,"[28, 48, 38]",ok,ok,1,1
+GLM-5.4,Da5a7aac9040225,[14],14,"[14, 16, 18]",ok,ok,1,1
+GLM-5.4,D3030c8d578ab48,[16],16,"[16, 60, 22]",ok,ok,1,1
+GLM-5.4,D422dd99b429206,[12],36,"[36, 12, 50]",ok,ok,0,1
+GLM-5.4,D31d4cc12512b1f,[20],20,"[82, 20, 30]",ok,ok,1,1
+GLM-5.4,D3c5628d942a67b,[18],18,"[18, 44, 24]",ok,ok,1,1
+GLM-5.4,D33742e78547a3f,[26],26,"[26, 30, 18]",ok,ok,1,1
+GLM-5.4,Db6517b461e27f1,[22],82,"[82, 22, 112]",ok,ok,0,1
+GLM-5.4,Db3c0086f677c88,[26],24,"[24, 76, 80]",ok,ok,0,0
+GLM-5.4,D1db723bbb29723,[28],28,"[28, 62, 64]",ok,ok,1,1
+GLM-5.4,Db170dc6c31ffeb,[38],38,"[38, 100, 144]",ok,ok,1,1
+GLM-5.4,D570daa7cf04399,[68],68,"[32, 58, 34]",ok,ok,1,0
+GLM-5.4,D3edfcd0c722b14,[26],26,"[26, 30, 74]",ok,ok,1,1
+GLM-5.4,D2c6e3536f8bbcc,[24],22,"[22, 26, 54]",ok,ok,0,0
+GLM-5.4,D99e20fa7b3bbf3,[68],48,"[48, 64, 124]",ok,ok,0,0
+GLM-5.4,Df649db7e93e72c,[68],88,"[80, 88, 104]",ok,ok,0,0
+GLM-5.4,D1ec163a16801e6,[52],52,"[52, 84, 54]",ok,ok,1,1
+GLM-5.4,Dcb8efe3f1c155f,[26],26,"[26, 60, 28]",ok,ok,1,1
+GLM-5.4,D680c7e45d84abc,[18],18,"[18, 26, 24]",ok,ok,1,1
+GLM-5.4,Dd4020d6c7bbc11,[24],24,"[24, 30, 72]",ok,ok,1,1
+GLM-5.4,D1e7d317f32ea53,[56],56,"[56, 138, 176]",ok,ok,1,1
+GLM-5.4,Ddc3dc32613d5a9,[34],16,"[16, 30, 60]",ok,ok,0,0
+GLM-5.4,D6848ed40b9058b,[40],40,"[40, 54, 62]",ok,ok,1,1
+GLM-5.4,Dd65694625c1e5e,[28],28,"[28, 30, 36]",ok,ok,1,1
+GLM-5.4,Df3e8a7163ea6fb,[180],146,"[172, 180, 176]",ok,ok,0,1
+GLM-5.4,D5d9ca547a4f73b,[80],48,"[48, 50, 68]",ok,ok,0,0
+GLM-5.4,D3acca530c84711,"[22, 26]",30,"[30, 22, 26]",ok,ok,0,1
+GLM-5.4,D5abf7ab1acbfe3,"[26, 30]",26,"[26, 40, 30]",ok,ok,1,1
+GLM-5.4,D6137bdfa8681dc,"[74, 98]",74,"[84, 74, None]",ok,invalid_steps,1,1
+GLM-5.4,Db97e33c58c58f5,[16],16,"[16, 40, 38]",ok,ok,1,1
+GLM-5.4,Df9f9302845a9f2,"[36, 40]",36,"[36, 50, 40]",ok,ok,1,1
+GLM-5.4,D591ae9b2bfb5f2,[170],166,"[None, 92, None]",ok,invalid_steps,0,0
+GLM-5.4,Dad160ffd33c028,[34],34,"[34, 40, 38]",ok,ok,1,1
+GLM-5.4,Y87f6040a77d2c4,[30],30,"[30, 42, 26]",ok,ok,1,1
+GLM-5.4,D9c94fb4872b23c,[28],60,"[60, 28, 40]",ok,ok,0,1
+GLM-5.4,Dfaf13582dab1a1,[36],36,"[36, 62, 42]",ok,ok,1,1
+GPT-6 Luna,D7145f0820beff2,[46],46,"[46, 44, 50]",ok,ok,1,1
+GPT-6 Luna,Ddd22ce675423e7,[64],64,"[64, 90, 144]",ok,ok,1,1
+GPT-6 Luna,Daa2081075590f6,[26],22,"[22, 24, 26]",ok,ok,0,1
+GPT-6 Luna,D3e6c038e666d39,[56],56,"[56, 52, 36]",ok,ok,1,1
+GPT-6 Luna,Daf11d393e6e181,[52],53,"[None, None, 44]",invalid_step,invalid_steps,0,0
+GPT-6 Luna,D0891e727a5df10,[68],68,"[68, 66, 60]",ok,ok,1,1
+GPT-6 Luna,D9bca1c9f9ced01,[50],50,"[50, 48, 44]",ok,ok,1,1
+GPT-6 Luna,Da10cbbf921a220,[52],38,"[52, 64, 38]",ok,ok,0,1
+GPT-6 Luna,D78b7fb62b19936,[28],22,"[28, 22, 38]",ok,ok,0,1
+GPT-6 Luna,D2f8b2f6d856b5e,[30],30,"[30, 22, 52]",ok,ok,1,1
+GPT-6 Luna,D65235931410139,[28],28,"[28, 14, 18]",ok,ok,1,1
+GPT-6 Luna,Dd70084660231c6,[58],66,"[56, 58, 66]",ok,ok,0,1
+GPT-6 Luna,Dbed20589c89eec,[166],86,"[None, 100, 86]",ok,invalid_steps,0,0
+GPT-6 Luna,D9cc70adbfb8ccf,[28],28,"[28, 42, 30]",ok,ok,1,1
+GPT-6 Luna,D063f51736aa39c,[28],28,"[28, 48, 38]",ok,ok,1,1
+GPT-6 Luna,Da5a7aac9040225,[14],14,"[14, 16, 18]",ok,ok,1,1
+GPT-6 Luna,D3030c8d578ab48,[16],16,"[16, 22, 54]",ok,ok,1,1
+GPT-6 Luna,D422dd99b429206,[12],12,"[12, 50, 36]",ok,ok,1,1
+GPT-6 Luna,D31d4cc12512b1f,[20],20,"[20, 28, 58]",ok,ok,1,1
+GPT-6 Luna,D3c5628d942a67b,[18],18,"[18, 38, 44]",ok,ok,1,1
+GPT-6 Luna,D33742e78547a3f,[26],18,"[18, 30, 26]",ok,ok,0,1
+GPT-6 Luna,Db6517b461e27f1,[22],82,"[None, 46, 80]",ok,invalid_steps,0,0
+GPT-6 Luna,Db3c0086f677c88,[26],77,"[18, 26, 30]",invalid_step,ok,0,1
+GPT-6 Luna,D1db723bbb29723,[28],38,"[54, 62, 52]",ok,ok,0,0
+GPT-6 Luna,Db170dc6c31ffeb,[38],38,"[None, 144, 146]",ok,invalid_steps,1,0
+GPT-6 Luna,D570daa7cf04399,[68],42,"[42, 38, 32]",ok,ok,0,0
+GPT-6 Luna,D3edfcd0c722b14,[26],26,"[26, 34, 30]",ok,ok,1,1
+GPT-6 Luna,D2c6e3536f8bbcc,[24],16,"[None, 26, 54]",ok,invalid_steps,0,0
+GPT-6 Luna,D99e20fa7b3bbf3,[68],48,"[48, 54, None]",ok,invalid_steps,0,0
+GPT-6 Luna,Df649db7e93e72c,[68],88,"[None, 80, 104]",ok,invalid_steps,0,0
+GPT-6 Luna,D1ec163a16801e6,[52],52,"[52, None, 54]",ok,invalid_steps,1,1
+GPT-6 Luna,Dcb8efe3f1c155f,[26],26,"[60, 26, 84]",ok,ok,1,1
+GPT-6 Luna,D680c7e45d84abc,[18],18,"[18, 20, 32]",ok,ok,1,1
+GPT-6 Luna,Dd4020d6c7bbc11,[24],24,"[24, 30, 54]",ok,ok,1,1
+GPT-6 Luna,D1e7d317f32ea53,[56],56,"[56, None, 194]",ok,invalid_steps,1,1
+GPT-6 Luna,Ddc3dc32613d5a9,[34],30,"[30, 28, 32]",ok,ok,0,0
+GPT-6 Luna,D6848ed40b9058b,[40],40,"[40, 54, None]",ok,invalid_steps,1,1
+GPT-6 Luna,Dd65694625c1e5e,[28],28,"[28, 32, 36]",ok,ok,1,1
+GPT-6 Luna,Df3e8a7163ea6fb,[180],172,"[172, 180, 88]",ok,ok,0,1
+GPT-6 Luna,D5d9ca547a4f73b,[80],48,"[48, 64, 66]",ok,ok,0,0
+GPT-6 Luna,D3acca530c84711,"[22, 26]",30,"[30, 22, None]",ok,invalid_steps,0,1
+GPT-6 Luna,D5abf7ab1acbfe3,"[26, 30]",42,"[26, 30, 40]",ok,ok,0,1
+GPT-6 Luna,D6137bdfa8681dc,"[74, 98]",88,"[88, 84, 74]",ok,ok,0,1
+GPT-6 Luna,Db97e33c58c58f5,[16],16,"[16, 38, 50]",ok,ok,1,1
+GPT-6 Luna,Df9f9302845a9f2,"[36, 40]",36,"[36, 40, 48]",ok,ok,1,1
+GPT-6 Luna,D591ae9b2bfb5f2,[170],184,"[184, 172, 166]",ok,ok,0,0
+GPT-6 Luna,Dad160ffd33c028,[34],34,"[34, 68, 82]",ok,ok,1,1
+GPT-6 Luna,Y87f6040a77d2c4,[30],30,"[26, 30, 42]",ok,ok,1,1
+GPT-6 Luna,D9c94fb4872b23c,[28],28,"[28, 40, 38]",ok,ok,1,1
+GPT-6 Luna,Dfaf13582dab1a1,[36],38,"[40, 38, 36]",ok,ok,0,1

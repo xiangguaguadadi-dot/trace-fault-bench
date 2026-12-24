@@ -1,0 +1,70 @@
+{
+  "files": {
+    "predictions/trace/direct_glm/top1.jsonl": "61b18f92c9bb66259cee8c6b8e5277bcb2e4cba61e3804de789cce2db65b99f7",
+    "predictions/trace/direct_glm/top3.jsonl": "134919b41b7289e02c93cada08cd0b8b9954d4a4acd12b3a9b8f4c048639df3d",
+    "predictions/trace/rca_glm/top1.jsonl": "2e1e1269e80b539573b11a7d855c348b7cbdabc8e2983a9893fc2b6e97034a01",
+    "predictions/trace/rca_glm/top3.jsonl": "0477234e94b9bec8a75d779ae4c52351d255a22a2f08ec515c6779fa7c508db3",
+    "predictions/trace/direct_luna/top1.jsonl": "482dae92ac24f570acd7381967c5073187f5fc963f41d36cd48338859dbac04d",
+    "predictions/trace/direct_luna/top3.jsonl": "5b12b4e31ba80364e16983ad23ae473c3a3f5bfd11b91f91853c7c131548cd97",
+    "predictions/trace/rca_luna/top1.jsonl": "067a65949f68c079e9dbde2584ec053a1b415c5d0962d0f1dde817d3439d877b",
+    "predictions/trace/rca_luna/top3.jsonl": "a57b453bf8928f3fd83d093b30039bdfc04e87a5eea3e608cd3c7d82b0c106a8",
+    "predictions/errors/direct_glm/top1.jsonl": "2006b577d327e264363b9ffc7456088004022580c0efca84574f5cde070bf86a",
+    "predictions/errors/direct_glm/top3.jsonl": "45520dc8d864a5b386779248554c03a65c9fad501670e407d7426743c0f4e6da",
+    "predictions/errors/rca_glm/top1.jsonl": "cbc66b630d9d9ab247cb3343755ce4f092795c24aeca29a90383c7545b31f544",
+    "predictions/errors/rca_glm/top3.jsonl": "dd627374c2b58c5e01c66e6a621e97ef705c251c560506c6666431a34779f672",
+    "predictions/errors/direct_luna/top1.jsonl": "9e9093f010ac2c9d57e0e60fb154d2642fa2c4cf47225202b0bc725b2767599b",
+    "predictions/errors/direct_luna/top3.jsonl": "030e189db608791790bef8385c5653058a90453018b4d74bf8b3d825cad45984",
+    "predictions/errors/rca_luna/top1.jsonl": "305bb7c0b4bc58f388ce012b2340769ffb6e556fbfc36c8b591a61c7306308ad",
+    "predictions/errors/rca_luna/top3.jsonl": "1abd24e21ca7e8bdbd9867574a52242ae31b647c2deff5e576e1a407cdb58a27",
+    "predictions/trace/direct_flash/top1.jsonl": "84005fe917d66211b3bcade84b6ea9e501608cb57f982fac2ed9b22846161fb1",
+    "predictions/trace/direct_flash/top3.jsonl": "11bef27a621ae2de240ce0c36c4de4f18888dbc1d23be9a9fb3e1976b6e0117d",
+    "predictions/trace/rca_flash/top1.jsonl": "1419b2cf2453451d2b15a54240ac7487d670c7fe1e990722a1071f2a4ec82c6d",
+    "predictions/trace/rca_flash/top3.jsonl": "375705f52e975c76ad1cddadf20e593d32b2e3af7df5627127a337483a9a2f89"
+  },
+  "expected_hits": {
+    "trace": {
+      "direct_glm": [
+        35,
+        40
+      ],
+      "rca_glm": [
+        35,
+        42
+      ],
+      "direct_luna": [
+        28,
+        38
+      ],
+      "rca_luna": [
+        24,
+        37
+      ],
+      "direct_flash": [
+        30,
+        28
+      ],
+      "rca_flash": [
+        32,
+        29
+      ]
+    },
+    "errors": {
+      "direct_glm": [
+        45,
+        48
+      ],
+      "rca_glm": [
+        47,
+        48
+      ],
+      "direct_luna": [
+        31,
+        38
+      ],
+      "rca_luna": [
+        29,
+        40
+      ]
+    }
+  }
+}

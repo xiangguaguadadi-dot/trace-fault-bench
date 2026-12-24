@@ -1,0 +1,26 @@
+{
+  "GLM-5.4": {
+    "Anchor Accuracy@1": {
+      "hits": 45,
+      "total": 50,
+      "accuracy": 0.9
+    },
+    "Anchor Accuracy@3": {
+      "hits": 48,
+      "total": 50,
+      "accuracy": 0.96
+    }
+  },
+  "GPT-6 Luna": {
+    "Anchor Accuracy@1": {
+      "hits": 31,
+      "total": 50,
+      "accuracy": 0.62
+    },
+    "Anchor Accuracy@3": {
+      "hits": 37,
+      "total": 50,
+      "accuracy": 0.74
+    }
+  }
+}
